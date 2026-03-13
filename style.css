@@ -1,0 +1,33 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: black;
+    color: lime;
+}
+
+#time {
+    font-size: 70px;      
+    letter-spacing: 2px;
+    font-weight: 800;
+    text-align: center;
+    padding: 20px 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px lime, 0 0 50px lime inset;
+}
+
+@media (max-width: 480px) {
+    #time {
+        font-size: 60px;
+        padding: 15px 20px;
+    }
+}
